@@ -1,5 +1,4 @@
-# MicroPython and Zephyr port on FRDM-MCXN947
-## Overview
+# Overview
 [Zephyr RTOS](https://zephyrproject.org/) is an [open source](https://github.com/zephyrproject-rtos/zephyr) real time operating system used in embedded development. It provides a kernel, file system, device drivers, firmware, high and low level API and a broad hardware support.
 
 [MicroPython](https://docs.micropython.org/en/latest/) is an [open source](https://github.com/micropython/micropython) subset of Python 3 programming language that is optimized
