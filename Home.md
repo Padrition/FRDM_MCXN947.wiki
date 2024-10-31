@@ -4,7 +4,7 @@
   - [Resources about the technologies](https://github.com/Padrition/FRDM_MCXN947/wiki#resources-about-the-technologies)
   - [Setting up development environment](https://github.com/Padrition/FRDM_MCXN947/wiki#setting-up-development-environment)
     - [Zephyr set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki#settig-up-zephyr)
-* [Set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
+* [Setting up Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
 
 # Overview
 
