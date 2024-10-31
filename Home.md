@@ -22,4 +22,6 @@ for use on micro controllers and embedded devices.
 
 ### Settig up Zephyr
 
-[Set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
+In this section you will be guided on how to set up you development environment. All the steps were tested only on Arch Linux, steps provided for other Linux distributions and other operating systems were taken from the [official get started guide](https://docs.zephyrproject.org/latest/develop/getting_started/index.html)
+
+[Zephyr set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
