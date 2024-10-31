@@ -2,6 +2,7 @@
 * [*Home*](https://github.com/Padrition/FRDM_MCXN947/wiki)
   - [Overview](https://github.com/Padrition/FRDM_MCXN947/wiki#Overview)
   - [Resources about the technologies](https://github.com/Padrition/FRDM_MCXN947/wiki#resources-about-the-technologies)
+  - [Setting up development environment](https://github.com/Padrition/FRDM_MCXN947/wiki#setting-up-development-environment)
 * [Set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
 
 # Overview
