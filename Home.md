@@ -1,4 +1,13 @@
 # Overview
+
+This is a wiki for a bachelor thesis **MicroPython port for Zephyr RTOS**. In it I document my development process and steps taken during the preparation and future development for the thesis. This documentation can server for other developers, engineers and students that would like to try themselves with those technologies and bring them closer together.
+
+### Index
+* [**Home**](https://github.com/Padrition/FRDM_MCXN947/wiki)
+* [Set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
+
+### Resources on the technologies
+
 [Zephyr RTOS](https://zephyrproject.org/) is an [open source](https://github.com/zephyrproject-rtos/zephyr) real time operating system used in embedded development. It provides a kernel, file system, device drivers, firmware, high and low level API and a broad hardware support.
 
 [MicroPython](https://docs.micropython.org/en/latest/) is an [open source](https://github.com/micropython/micropython) subset of Python 3 programming language that is optimized
