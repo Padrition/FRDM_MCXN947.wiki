@@ -8,7 +8,7 @@
 
 This is a wiki for a bachelor thesis **MicroPython port for Zephyr RTOS**. In it I document my development process and steps taken during the preparation and future development for the thesis. This documentation can server for other developers, engineers and students that would like to try themselves with those technologies and bring them closer together.
 
-## Resources about the technologies
+# Resources about the technologies
 
 [Zephyr RTOS](https://zephyrproject.org/) is an [open source](https://github.com/zephyrproject-rtos/zephyr) real time operating system used in embedded development. It provides a kernel, file system, device drivers, firmware, high and low level API and a broad hardware support.
 
