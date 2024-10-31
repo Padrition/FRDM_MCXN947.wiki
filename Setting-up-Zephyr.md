@@ -9,20 +9,21 @@ First we want to get our Zephyr development environment ready. We will need to i
 First make sure to update your system 
 * ### Install dependencies
 Then you will need to install development dependencies
-### Arch Linux
+### Linux
+    ### Arch Linux
 ```
 sudo pacman -S git cmake ninja gperf ccache dfu-util dtc wget \
     python-pip python-setuptools python-wheel tk xz file make
 ```
 
-### Fedora
+    ### Fedora
 ```
 sudo dnf group install "Development Tools" "C Development Tools and Libraries"
 sudo dnf install cmake ninja-build gperf dfu-util dtc wget which \
   python3-pip python3-tkinter xz file python3-devel SDL2-devel
 ```
 
-### Ubuntu
+   ### Ubuntu
 ```
 sudo apt-get install --no-install-recommends git cmake ninja-build gperf \
   ccache dfu-util device-tree-compiler wget \
