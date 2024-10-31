@@ -5,3 +5,9 @@
 for use on micro controllers and embedded devices.
 
 [FRDM-MCXN947](https://www.nxp.com/design/design-center/development-boards-and-designs/general-purpose-mcus/frdm-development-board-for-mcx-n94-n54-mcus:FRDM-MCXN947) is a NPX's development board that can extend it's capabilities with extension boards.
+
+# Setting up development environment
+
+### Settig up Zephyr
+
+[Set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
