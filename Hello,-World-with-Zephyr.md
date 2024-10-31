@@ -2,6 +2,7 @@
 * [Hello, World with Zephyr]()
   - [Building first program](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-with-Zephyr#building-first-program)
   - [Flashing first program](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-with-Zephyr#flashing-first-program)
+  - [Tinkering the first program](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-with-Zephyr#tinkering-the-first-program)
 
 # Building and flashing programs on FRDM-MCXN947
 In this section we will install(flash) on our board two programs to see if we have working Zephyr development environment. (See the [set up section](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr) if you have not yet.)
@@ -58,7 +59,7 @@ If every thing goes correctly the `blinky` program will be flashed onto your *FR
 
 By default `west flash` will use `LinkServer` to install binary onto the *FRDM-MCXN947* board. But if you choose, you can flash it with `J-Link`, [here](https://docs.zephyrproject.org/latest/boards/nxp/frdm_mcxn947/doc/index.html#using-j-link) is the subsection from Zephyr that describes how to do that.
 
-### Tinkering the first program
+## Tinkering the first program
 
 Lets tinker a bit our first `blinky` program, rebuild and reflash it onto our board.
 
