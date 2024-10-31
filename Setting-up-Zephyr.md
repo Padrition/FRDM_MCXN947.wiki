@@ -5,9 +5,9 @@
 # Zephyr
 First we want to get our Zephyr development environment ready. We will need to install dependencies, Zephyr SDK, Zephyr Dev Kit
 
-* ### System update
+## System update
 First make sure to update your system 
-* ### Install dependencies
+## Install dependencies
 Then you will need to install development dependencies
 ### Linux
 ##### Arch Linux
@@ -84,10 +84,10 @@ choco install cmake --installargs 'ADD_CMAKE_TO_PATH=System'
 choco install ninja gperf python311 git dtc-msys2 wget 7zip
 ```
 
-* ### Install the Zephyr Software Development Kit
+## Install the Zephyr Software Development Kit
 There are two ways how to get Zephyrs SDK: install it with `west` cli util or to download and install it manually. I prefer and will use myself the manual installation, but you can skip it and use `west` later instead.
 
-#### Linux
+### Linux
 cd into preferred directory, then:
 ```
 wget https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.17.0/zephyr-sdk-0.17.0_linux-x86_64.tar.xz
@@ -113,7 +113,7 @@ sudo cp ~/zephyr-sdk-0.17.0/sysroots/x86_64-pokysdk-linux/usr/share/openocd/cont
 sudo udevadm control --reload
 ```
 
-#### macOS
+### macOS
 Download and verify the [Zephyr SDK bundle](https://github.com/zephyrproject-rtos/sdk-ng/releases/tag/v0.17.0):
 
 ```
@@ -136,7 +136,7 @@ cd zephyr-sdk-0.17.0
 ./setup.sh
 ```
 
-#### Windows
+### Windows
 Open a `cmd.exe` terminal window as a **regular user**
 
 Download the [Zephyr SDK bundle](https://github.com/zephyrproject-rtos/sdk-ng/releases/tag/v0.17.0):
@@ -156,33 +156,35 @@ cd zephyr-sdk-0.17.0
 setup.cmd
 ```
 
-* ### Get Zephyr and install Python dependencies
+## Get Zephyr and install Python dependencies
 You will need to install Zephyr's additional python dependencies and get Zephyrs source code
 
-* First install Python `venv`:
-#### Arch Linux
+First install Python `venv`:
+
+### Linux
+##### Arch Linux
 Python 3.3+ [comes preinstalled](https://wiki.archlinux.org/title/Python/Virtual_environment#Installation) with `venv` module.
 
-#### Fedora
+##### Fedora
 ```
 sudo dnf install python-virtualenv
 ```
 
-#### Ubuntu
+##### Ubuntu
 ```
 sudo apt install python3-venv
 ```
 
-#### macOS & Windows
+### macOS & Windows
 `venv` should have been installed along with Python.
 
-* Create a new virtual environment:
-#### Linux & macOs
+Create a new virtual environment:
+### Linux & macOs
 
 ```
 python3 -m venv ~/zephyrproject/.venv
 ```
-#### Windows:
+### Windows:
 Open a `cmd.exe` terminal window as a *regular user*
 
 ```
@@ -190,24 +192,24 @@ cd %HOMEPATH%
 python -m venv zephyrproject\.venv
 ```
 
-* Activate the virtual environment:
+Activate the virtual environment:
 
-#### Linux & macOS
+### Linux & macOS
 ```
 source ~/zephyrproject/.venv/bin/activate
 ```
 
-#### Windows
+### Windows
 ```
 zephyrproject\.venv\Scripts\activate.bat
 ```
 
-* Install `west`:
+Install `west`:
 
 ```
 pip install west
 ```
-* Get Zephyr source code:
+Get Zephyr source code:
 cd into your `zephyrproject` directory and run:
 ```
 west init
@@ -215,22 +217,22 @@ west update
 ```
 This will download the latest Zephyr version.
 
-* Export a Zephyr CMake package. This allows CMake to automatically load boilerplate code required for building Zephyr applications.
+Export a Zephyr CMake package. This allows CMake to automatically load boilerplate code required for building Zephyr applications.
 ```
 west zephyr-export
 ```
-* Zephyr’s scripts/requirements.txt file declares additional Python dependencies. Install them with pip.
+Zephyr’s scripts/requirements.txt file declares additional Python dependencies. Install them with pip.
 ```
 pip install -r ~/zephyrproject/zephyr/scripts/requirements.txt
 ```
 
-* ### Install the Zephyr SDK(if you haven't yet)
+## Install the Zephyr SDK(if you haven't yet)
 
 ```
 west sdk install
 ```
 
-* ### Installing NXP LinkServer
+## Installing NXP LinkServer
 You might want to skip this step if you do not work with NXPs boards, but 
 since I use NXPs FRDM-MCXN947 board I need LinkServer utility to flash
 Zephyr on the board.
@@ -239,20 +241,20 @@ Here I provide only steps to install LinkServer on **Arch Linux**. \
 For other distributions I recommend to check if package repositories, or consult wiki and forums. \
 Other operating systems might want to use the official installer.
 
-* Get the binary
+#### Get the binary
 
 First go to [LinkServer Download](https://www.nxp.com/design/design-center/software/development-software/mcuxpresso-software-and-tools-/linkserver-for-microcontrollers:LINKERSERVER)
 page and download Linux binary option, which is a `.deb.bin` file
 
-* Create PKGBUILD file 
+#### Create PKGBUILD file 
 
 In the directory with the downloaded binary(I simply moved it to Desktop)
 create a `PKGBUILD` file and paste in the following [AUR script](https://aur.archlinux.org/cgit/aur.git/tree/PKGBUILD?h=linkserver)
  maintained and provided by [KafCoppelia](https://github.com/KafCoppelia).
 
- Save the `PKGBUILD` file.
+Save the `PKGBUILD` file.
 
- * Build the LinkServer
+#### Build the LinkServer
 
  Use `makepkg` to build the LinkServer:
  ```
@@ -262,7 +264,7 @@ create a `PKGBUILD` file and paste in the following [AUR script](https://aur.arc
  After that the building process will start and LinkServer will be installed to `/opt/linkserver`
  directory.
 
- * Add LinkServer to `PATH` variable
+#### Add LinkServer to `PATH` variable
 
  I added:
  ```
@@ -273,6 +275,7 @@ create a `PKGBUILD` file and paste in the following [AUR script](https://aur.arc
  source .bash_profile
  ```
 
- **NOTE:** VS Code will pickup changes only after system reboot(or so it seamed to me).
+>[!NOTE]
+>VS Code will pickup changes only after system reboot(or so it seamed to me).
 
  Now you should have working LinkServer
