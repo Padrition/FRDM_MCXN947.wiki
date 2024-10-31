@@ -7,7 +7,7 @@
   - [Get Zephyr and install Python dependencies](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#get-zephyr-and-install-python-dependencies)
   - [Install the Zephyr SDK(if you haven't yet)](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#install-the-zephyr-sdkif-you-havent-yet)
   - [Installing NXP LinkServer](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#installing-nxp-linkserver)
-  - [(Optional) Configure serial port]()
+  - [(Optional) Configure serial port](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#optional-configure-serial-port)
 
 # Zephyr
 First we want to get our Zephyr development environment ready. We will need to install dependencies, Zephyr SDK, Zephyr Dev Kit, LinkServer and optionally a serial terminal.
