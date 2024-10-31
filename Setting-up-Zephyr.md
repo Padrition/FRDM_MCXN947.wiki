@@ -1,6 +1,6 @@
 ### Index
 * [Home](https://github.com/Padrition/FRDM_MCXN947/wiki)
-* [*Set up and installation guide*](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
+* [*Setting up Zephyr*](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
   - [System update](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#system-update)
   - [Install dependencies](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#install-dependencies)
   - [Install the Zephyr Software Development Kit](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#install-the-zephyr-software-development-kit)
