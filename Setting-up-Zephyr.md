@@ -1,5 +1,7 @@
-## Navigation
+### Index
 * [Home](https://github.com/Padrition/FRDM_MCXN947/wiki)
+* [*Set up and installation guide*](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
+
 
 ## Development set up
 In this section you will be guided on how to set up you development environment.
