@@ -7,6 +7,8 @@
   - [Get Zephyr and install Python dependencies](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#get-zephyr-and-install-python-dependencies)
   - [Install the Zephyr SDK(if you haven't yet)](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#install-the-zephyr-sdkif-you-havent-yet)
   - [Installing NXP LinkServer](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#installing-nxp-linkserver)
+  - [(Optional) Configure serial port]()
+
 # Zephyr
 First we want to get our Zephyr development environment ready. We will need to install dependencies, Zephyr SDK, Zephyr Dev Kit, LinkServer and optionally a serial terminal.
 
@@ -289,4 +291,31 @@ Save the `PKGBUILD` file.
 
 You can skip this part if you do not plan to use FRDM-MCXN947 from within.
 
-I will [minicom](https://salsa.debian.org/minicom-team/minicom).
+There are plenty of programs and utilities that can help you with seeing inside your device.
+I will list some options here, but personally I have only experience with [minicom](https://salsa.debian.org/minicom-team/minicom).
+### Linux & Mac
+There are plenty of programs and utilities that would work on both systems. [Screen](https://www.gnu.org/software/screen/) and [minicom](https://salsa.debian.org/minicom-team/minicom) are one of those programs. 
+
+On Linux use your package manager to install what you would like to use, on macOS you can use [Homebrew](https://brew.sh/) for installation.
+
+### Windows
+There is a program called [PuTTY](https://www.putty.org/) that has many uses and serial port is one of them.
+
+Of course there are many more programs and utilities you are free to choose from.
+
+
+
+To connect to your *FRDM-MCXN947* device you first need to connect it to your PC with USB. On your *FRDM-MCXN947* connect USB-C to MCU-Link USB(J17) port and on you PC connect to USB port.
+
+Configure your serial port terminal with the following values:
+```
+Baud rate: 115200
+Data size: 8
+Parity: None
+Stop bit: 1
+```
+###### Taken from [here](https://www.nxp.com/document/guide/getting-started-with-frdm-mcxn947:GS-FRDM-MCXNXX?section=build-and-run)
+
+Also in `minicom` (and probably in other utilities) you will need to specify the correct device. For me it was `/dev/ttyACM0`.
+
+After configuring you can connect to your *FRDM-MCXN947* device, but will probably not see much. In the next section we will build and flash our `Hello,World!` and `Blinky` programs with help of Zephyr.
