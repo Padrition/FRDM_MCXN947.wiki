@@ -46,7 +46,8 @@ Install [Homebrew](https://brew.sh/):
 
 After the Homebrew installation script completes, follow the on-screen instructions to add the Homebrew installation to the path.
 
-* On macOS running on Apple Silicon, this is achieved with:
+>[!NOTE]
+>On macOS running on Apple Silicon, this is achieved with:
 ```
 (echo; echo 'eval "$(/opt/homebrew/bin/brew shellenv)"') >> ~/.zprofile
 source ~/.zprofile
