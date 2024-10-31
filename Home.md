@@ -1,10 +1,9 @@
-### Index
+### Section Index
 * [*Home*](https://github.com/Padrition/FRDM_MCXN947/wiki)
   - [Overview](https://github.com/Padrition/FRDM_MCXN947/wiki#Overview)
   - [Resources about the technologies](https://github.com/Padrition/FRDM_MCXN947/wiki#resources-about-the-technologies)
   - [Setting up development environment](https://github.com/Padrition/FRDM_MCXN947/wiki#setting-up-development-environment)
     - [Zephyr set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki#settig-up-zephyr)
-* [Setting up Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
 
 # Overview
 
