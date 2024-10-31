@@ -1,6 +1,6 @@
 ### Index
 * [*Home*](https://github.com/Padrition/FRDM_MCXN947/wiki)
-  - Overview
+  - [Overview](https://github.com/Padrition/FRDM_MCXN947/wiki#Overview)
 * [Set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
 
 # Overview
