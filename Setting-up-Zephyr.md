@@ -33,6 +33,7 @@ sudo apt-get install --no-install-recommends git cmake ninja-build gperf \
 
 >[!NOTE]
 >for other distributions, please consult your wiki page and correct package names if needed.
+
 >[!NOTE]
 >if you do not have some of the dependencies in your package repository consider using third party package repository.
 
