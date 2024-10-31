@@ -3,7 +3,7 @@
 This is a wiki for a bachelor thesis **MicroPython port for Zephyr RTOS**. In it I document my development process and steps taken during the preparation and future development for the thesis. This documentation can server for other developers, engineers and students that would like to try themselves with those technologies and bring them closer together.
 
 ### Index
-* [**Home**](https://github.com/Padrition/FRDM_MCXN947/wiki)
+* [*Home*](https://github.com/Padrition/FRDM_MCXN947/wiki)
 * [Set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
 
 ### Resources on the technologies
