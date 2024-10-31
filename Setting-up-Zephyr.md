@@ -284,3 +284,9 @@ Save the `PKGBUILD` file.
 >VS Code will pickup changes only after system reboot.
 
  Now you should have working LinkServer
+
+## (Optional) Configure serial port
+
+You can skip this part if you do not plan to use FRDM-MCXN947 from within.
+
+I will [minicom](https://salsa.debian.org/minicom-team/minicom).
