@@ -2,14 +2,8 @@
 * [Home](https://github.com/Padrition/FRDM_MCXN947/wiki)
 * [*Set up and installation guide*](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
 
-
-## Development set up
-In this section you will be guided on how to set up you development environment.
-All the steps were tested only on Arch Linux, steps provided for other Linux distributions
-and other operating systems were taken from the [official get started guide](https://docs.zephyrproject.org/latest/develop/getting_started/index.html)
-
-### Zephyr
-First we want to get our Zephyr development environment ready.
+# Zephyr
+First we want to get our Zephyr development environment ready. We will need to install dependencies, Zephyr SDK, Zephyr Dev Kit
 
 * ### System update
 First make sure to update your system 
