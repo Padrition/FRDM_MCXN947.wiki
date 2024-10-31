@@ -4,6 +4,7 @@
   - [Resources about the technologies](https://github.com/Padrition/FRDM_MCXN947/wiki#resources-about-the-technologies)
   - [Setting up development environment](https://github.com/Padrition/FRDM_MCXN947/wiki#setting-up-development-environment)
     - [Zephyr set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki#settig-up-zephyr)
+    - [First program with Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-with-Zephyr)
 
 # Overview
 
@@ -22,6 +23,10 @@ for use on micro controllers and embedded devices.
 
 ### Settig up Zephyr
 
-In this section you will be guided on how to set up you development environment. All the steps were tested only on Arch Linux, steps provided for other Linux distributions and other operating systems were taken from the [official get started guide](https://docs.zephyrproject.org/latest/develop/getting_started/index.html)
+In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr) you will be guided on how to set up you development environment. All the steps were tested only on Arch Linux, steps provided for other Linux distributions and other operating systems were taken from the [official get started guide](https://docs.zephyrproject.org/latest/develop/getting_started/index.html)
 
 [Zephyr set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
+
+### First program with Zephyr
+
+In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-with-Zephyr) you will be guided on how to build a program for *FRDM-MCXN947* and install it on that board. I will also try to explain some Zephyr APIs and will help you write your own program.
