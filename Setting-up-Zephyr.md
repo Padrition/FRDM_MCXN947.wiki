@@ -1,3 +1,6 @@
+## Navigation
+* [Home](https://github.com/Padrition/FRDM_MCXN947/wiki)
+
 ## Development set up
 In this section you will be guided on how to set up you development environment.
 All the steps were tested only on Arch Linux, steps provided for other Linux distributions
