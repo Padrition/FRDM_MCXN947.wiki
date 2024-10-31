@@ -1,9 +1,14 @@
 ### Index
 * [Home](https://github.com/Padrition/FRDM_MCXN947/wiki)
 * [*Set up and installation guide*](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr)
-
+  - [System update](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#system-update)
+  - [Install dependencies](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#install-dependencies)
+  - [Install the Zephyr Software Development Kit](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#install-the-zephyr-software-development-kit)
+  - [Get Zephyr and install Python dependencies](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#get-zephyr-and-install-python-dependencies)
+  - [Install the Zephyr SDK(if you haven't yet)](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#install-the-zephyr-sdkif-you-havent-yet)
+  - [Installing NXP LinkServer](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#installing-nxp-linkserver)
 # Zephyr
-First we want to get our Zephyr development environment ready. We will need to install dependencies, Zephyr SDK, Zephyr Dev Kit
+First we want to get our Zephyr development environment ready. We will need to install dependencies, Zephyr SDK, Zephyr Dev Kit, LinkServer and optionally a serial terminal.
 
 ## System update
 First make sure to update your system 
@@ -276,6 +281,6 @@ Save the `PKGBUILD` file.
  ```
 
 >[!NOTE]
->VS Code will pickup changes only after system reboot(or so it seamed to me).
+>VS Code will pickup changes only after system reboot.
 
  Now you should have working LinkServer
