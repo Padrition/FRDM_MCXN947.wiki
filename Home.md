@@ -1,1 +1,7 @@
-Welcome to the FRDM_MCXN947 wiki!
+# Overview
+[Zephyr RTOS](https://zephyrproject.org/) is an [open source](https://github.com/zephyrproject-rtos/zephyr) real time operating system used in embedded development. It provides a kernel, file system, device drivers, firmware, high and low level API and a broad hardware support.
+
+[MicroPython](https://docs.micropython.org/en/latest/) is an [open source](https://github.com/micropython/micropython) subset of Python 3 programming language that is optimized
+for use on micro controllers and embedded devices.
+
+[FRDM-MCXN947](https://www.nxp.com/design/design-center/development-boards-and-designs/general-purpose-mcus/frdm-development-board-for-mcx-n94-n54-mcus:FRDM-MCXN947) is a NPX's development board that can extend it's capabilities with extension boards.
