@@ -1,2 +1,87 @@
 ### Section Index
 * [Using MicroPythin directly on FRDM-MCXN947]()
+
+# MicroPython
+[MicroPython](https://docs.micropython.org/en/latest/) is an open source subset of Python 3 tats optimized to be run on microcontroller and development boards.
+
+In this section I will show how to use MicroPython to program *FRDM-MCXN947*.
+
+## Installing MicroPython on FRDM-MCXN947
+
+First we need to install MicroPython on the board.
+As of November 2024, if you visit [MicroPython's download page](https://micropython.org/download/?vendor=NXP) and filter it for NXP's products you will not find *FRDM-MCXN947* in the list of supported devices(Maybe you can use the binary for the devices listed, but I've not tried). Sure there are ways to build the MicroPython binary from the source code for this board, but I will not dive into it, perhaps in some time there will be listed binaries for *FRDM-MCXN947*.
+
+But we still can find binaries to install in [this article](https://community.nxp.com/t5/NXP-Tech-Blog/Quick-start-guide-for-MicroPython-on-FRDM-MCXN947-board/ba-p/1799949) from NXP. 
+
+This article not only gives us a binary to work with, but also explains how we can install it and run our first MicroPython programs on *FRDM-MCXN947*. I would recommend give it a look, tho the methods used there to flash programs onto a board did not work for me.
+
+After downloading `firmware.bin` from the [article page](https://community.nxp.com/t5/NXP-Tech-Blog/Quick-start-guide-for-MicroPython-on-FRDM-MCXN947-board/ba-p/1799949) we can install MicroPython onto our board.
+
+First connect your *FRDM-MCXN947* via MCU-LINK(J17) to your PC.
+
+Run the following `LinkServer` command:
+```
+LinkServer flash MCXN947:FRDM-MCXN947 load firmware.bin  --addr 0
+```
+
+> [!NOTE]
+> If you do not have `LinkServer` installed reading [this part](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#installing-nxp-linkserver) of the [Setting up Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr) article.
+
+This will install MicroPython onto the board and if we use a serial terminal to peek into the board we will see a welcome message and REPL like this:
+
+```
+MicroPython v1.23.0-preview.83.g6cc5c454f on 2024-02-02; FRDM_MCXN947 with MCXN947VDF
+Type "help()" for more information.
+>>> 
+```
+
+Here you can try to write some MicroPython code and play around with the board.
+
+## Writing and flashing MicroPyton programs
+
+Here I will show how to write and install your first MicroPython program onto the board and run it.
+
+You also can use the method used in the [NXP article](https://community.nxp.com/t5/NXP-Tech-Blog/Quick-start-guide-for-MicroPython-on-FRDM-MCXN947-board/ba-p/1799949) but it did not work for me.
+
+For the method I used you will need to setup a Python `venv` virtual environment.
+
+```
+python3 -m venv ~/MicroPythonProject/.venv
+```
+
+And install an `rshell` utility:
+```
+pip install rshell
+```
+
+This will help us connect to the REPL on out board, then we can simply copy our `main.py` program onto the board and it will run.
+
+> [!NOTE]
+> If you copy `main.py` program onto the board with MicroPython this program will run automatically when the board boots.
+
+In the same directory where you created Python `venv` environment create a `main.py` file and populate it with this code:
+```Python
+import machine, time
+
+P3T_ADDR = 72
+
+i2c = machine.I2C(5, scl=machine.Pin('P1_17'), sda=machine.Pin('P1_16'))
+
+class P3T1755:
+    def __init__(self, i2c, addr):
+        self.addr = addr
+        self.i2c = i2c
+
+        self.i2c.writeto(self.addr, b'\x00')
+
+    def read(self):
+        temp_raw = i2c.readfrom(self.addr, 2)
+        temp_converted = ((temp_raw[0] << 4) | (temp_raw[1] >> 4)) * 0.0625
+        return temp_converted
+
+ts = P3T1755(i2c, P3T_ADDR)
+
+while(True):
+    print("Temperature: {:.2f} Deg.C".format(ts.read()))
+    time.sleep_ms(100)
+```
