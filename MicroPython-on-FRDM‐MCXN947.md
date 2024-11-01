@@ -39,6 +39,9 @@ Here you can try to write some MicroPython code and play around with the board.
 
 ## Writing and flashing MicroPyton programs
 
+> [!NOTE]
+> For this subsection I did not try to use `rshell` for Windows, you can try using the article mentioned below.
+
 Here I will show how to write and install your first MicroPython program onto the board and run it.
 
 You also can use the method used in the [NXP article](https://community.nxp.com/t5/NXP-Tech-Blog/Quick-start-guide-for-MicroPython-on-FRDM-MCXN947-board/ba-p/1799949) but it did not work for me.
@@ -47,6 +50,12 @@ For the method I used you will need to setup a Python `venv` virtual environment
 
 ```
 python3 -m venv ~/MicroPythonProject/.venv
+```
+
+And source it:
+
+```
+source ~/MicroPythonProject/.venv/bin/activate
 ```
 
 And install an `rshell` utility:
@@ -85,3 +94,54 @@ while(True):
     print("Temperature: {:.2f} Deg.C".format(ts.read()))
     time.sleep_ms(100)
 ```
+
+Now close serial terminal connected to the board if you have one open or `rshell` will not be able to connect to REPL.
+
+Connect `rshell` to the *FRDM-MCXN947* :
+
+```
+rshell -p /dev/ttyACM0
+```
+
+If everything ran good you will see similar output:
+```
+Using buffer-size of 32
+Connecting to /dev/ttyACM0 (buffer-size 32)...
+Trying to connect to REPL  connected
+Retrieving sysname ... unknown
+Testing if ubinascii.unhexlify exists ... Y
+Retrieving root directories ... 
+Setting time ... Nov 01, 2024
+Evaluating board_name ... pyboard
+Retrieving time epoch ... Jan 01, 2000
+Welcome to rshell. Use Control-D (or the exit command) to exit rshell.
+```
+
+Now we just need to copy our `main.py` program code onto the board.
+
+```
+cp main.py /pyboard/
+```
+
+After copying we can close `rshell` and reset the *FRDM-MCXN947* by pressing and holding SW1(RESET) button that's near MCU-LINK(J17).
+
+Now you can open serial terminal.
+
+Here is the output I'm getting:
+
+```
+Temperature: 26.75 Deg.C
+Temperature: 26.75 Deg.C
+Temperature: 26.75 Deg.C
+Temperature: 26.75 Deg.C
+Temperature: 26.75 Deg.C
+Temperature: 26.75 Deg.C
+Temperature: 26.75 Deg.C
+Temperature: 26.75 Deg.C
+Temperature: 26.75 Deg.C
+Temperature: 26.75 Deg.C
+Temperature: 26.75 Deg.C
+Temperature: 26.69 Deg.C
+```
+
+Which means that we've successfully wrote the program onto our *FRDM-MCXN947*.
