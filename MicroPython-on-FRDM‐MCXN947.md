@@ -1,5 +1,5 @@
 ### Section Index
-* [Using MicroPythin directly on FRDM-MCXN947]()
+* [MicroPython on FRDM-MCXN947]()
 
 # MicroPython
 [MicroPython](https://docs.micropython.org/en/latest/) is an open source subset of Python 3 tats optimized to be run on microcontroller and development boards.
