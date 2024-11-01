@@ -5,6 +5,7 @@
   - [Setting up development environment](https://github.com/Padrition/FRDM_MCXN947/wiki#setting-up-development-environment)
     - [Zephyr set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki#settig-up-zephyr)
     - [First program with Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki#first-program-with-zephyr)
+    - [Using MicroPython on FRDM-MCXN947](https://github.com/Padrition/FRDM_MCXN947/wiki#using-micropython-on-frdm-mcxn947)
 
 # Overview
 
