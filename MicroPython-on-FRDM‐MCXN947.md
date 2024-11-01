@@ -19,7 +19,7 @@ After downloading `firmware.bin` from the [article page](https://community.nxp.c
 
 First connect your *FRDM-MCXN947* via MCU-LINK(J17) to your PC.
 
-Run the following `LinkServer` command:
+Then run the following `LinkServer` command:
 ```
 LinkServer flash MCXN947:FRDM-MCXN947 load firmware.bin  --addr 0
 ```
