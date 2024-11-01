@@ -1,5 +1,7 @@
 ### Section Index
-* [MicroPython on FRDM-MCXN947]()
+* [MicroPython on FRDM-MCXN947](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-on-FRDM%E2%80%90MCXN947)
+  - [Installing MicroPython on FRDM-MCXN947](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-on-FRDM%E2%80%90MCXN947#installing-micropython-on-frdm-mcxn947)
+  - [Writing and flashing MicroPyton programs](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-on-FRDM%E2%80%90MCXN947#writing-and-flashing-micropyton-programs)
 
 # MicroPython
 [MicroPython](https://docs.micropython.org/en/latest/) is an open source subset of Python 3 tats optimized to be run on microcontroller and development boards.
