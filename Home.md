@@ -28,3 +28,7 @@ In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zeph
 ### First program with Zephyr
 
 In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-with-Zephyr) you will be guided on how to build a program for *FRDM-MCXN947* and install it on that board. I will also try to explain some Zephyr APIs and will help you write your own program.
+
+### Using MicroPython on *FRDM-MCXN947*
+
+In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-on-FRDM%E2%80%90MCXN947) you will be guided on how to install MicroPython on the *FRDM-MCXN947* board and how to write programs with Python's embedded subset and flash them onto the board.
