@@ -1,5 +1,7 @@
 ### Section Index
-* [MicroPython port to Zephyr RTOS]()
+* [MicroPython port to Zephyr RTOS](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-port-to-Zephyr-RTOS)
+  - [Getting started with MicroPyhon port to Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-port-to-Zephyr-RTOS#getting-started-with-micropyhon-port-to-zephyr)
+  - [Small program to test out the port](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-port-to-Zephyr-RTOS#small-program-to-test-out-the-port)
 
 # MicroPython port to Zephyr RTOS
 
