@@ -41,3 +41,8 @@ In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-por
 
 # Comparing MicroPython and MicroPython port
 
+After setting up development environment and getting somewhat familiar with Zephyr, NXPs' MicroPython and MicroPyton port to Zephyr we can compare the two implementations.
+
+### MicroPython modules
+In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Comparing-MicroPython-and-MicroPython-port-to-Zephyr#comparing-both-implementations) I draw parallels between two implementations and try to find which one support which modules.
+
