@@ -1,3 +1,9 @@
+### Section index
+* [Comparing MicroPython and MicroPython port to Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki/Comparing-MicroPython-and-MicroPython-port-to-Zephyr)
+  - [Supported modules](https://github.com/Padrition/FRDM_MCXN947/wiki/Comparing-MicroPython-and-MicroPython-port-to-Zephyr#supported-modules)
+  - [Comparing both implementations](https://github.com/Padrition/FRDM_MCXN947/wiki/Comparing-MicroPython-and-MicroPython-port-to-Zephyr#comparing-both-implementations)
+
+
 # Comparing MicroPython and MicroPython port to Zephyr
 
 ## Supported modules
