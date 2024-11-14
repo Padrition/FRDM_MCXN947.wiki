@@ -7,6 +7,8 @@
     - [First program with Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki#first-program-with-zephyr)
     - [Using MicroPython on FRDM-MCXN947](https://github.com/Padrition/FRDM_MCXN947/wiki#using-micropython-on-frdm-mcxn947)
     - [MicroPython port to Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki#micropython-port-to-zephyr)
+  - [Comparing MicroPython and MicroPython port](https://github.com/Padrition/FRDM_MCXN947/wiki#comparing-micropython-and-micropython-port)
+    - [MicroPython modules](https://github.com/Padrition/FRDM_MCXN947/wiki#micropython-modules)
 
 # Overview
 
