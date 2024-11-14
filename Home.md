@@ -38,3 +38,6 @@ In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-on-
 ### MicroPython port to Zephyr
 
 In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-port-to-Zephyr-RTOS) you will be guided on how to build and install MicroPython on Zephyr RTOS. This section uses MicroPython port for Zephyr.
+
+# Comparing MicroPython and MicroPython port
+
