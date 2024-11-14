@@ -1,7 +1,7 @@
 # Comparing MicroPython and MicroPython port to Zephyr
 
 ## Supported modules
-First we will take a look into what modules are supported in both NXPs' MicroPython implementation and MicroPython port to Zephyr.
+First we will take a look into what modules are supported in both NXPs' MicroPython implementation and MicroPython port to Zephyr. After that is done we can compare both implementations in terms of modules they support.
 
 From MicroPythons' [MicroPython libraries page](https://docs.micropython.org/en/latest/library/index.html) we can learn that on some ports of MicroPython we can view supported modules by using:
 ```Python
@@ -191,12 +191,56 @@ object <module 'math'> is of type module
 
 After spending some time and through trial and error I've got this list of modules that I'm able to import and use `help()` on them:
 ```
-binascii    hashlib        os        usys     zsencor
+binascii    hashlib        os        usys     zsensor
 
-builins     machine        socket    utime    zsensor
+builins     machine        socket    utime
 
 errno       math           sys       vfs
 
 gc          micropython    time      zephyr
 ```
 
+## Comparing both implementations
+
+Here I've prepared  this table to let you compare available modules in both MicroPython implementations:
+
+| MicroPython Port to Zephyr | NXP's MicroPython implementation |
+| --- | --- |
+| binascii | array |
+| builins | asyncio |
+| errno | binascii |
+| gc | builtins |
+| hashlib | cmath |
+| machine | collections |
+| math | deflate |
+| micropython | dht |
+| os | ds18x20 |
+| socket | errno |
+| sys | framebuf |
+| time | gc |
+| usys | hashlib |
+| utime | heapq |
+| vfs | io |
+| zephyr | json |
+| zsensor | machine |
+| | math |
+| | mcx |
+| | micropython |
+| | onewire |
+| | os |
+| | platform |
+| | random |
+| | re |
+| | select |
+| | struct |
+| | sys |
+| | time |
+| | uasyncio |
+| | uctypes |
+
+> [!NOTE]
+> Of all listed above modules **MicroPython NXP's implementation** do not support only `socket` module.
+>
+> In turn **MicroPython port to Zephyr** do not support `array`, `asyncio`, `cmath`, `collections`, `deflate`, `dht`,
+> `ds18x20`, `framebuf`, `select`, `ausyncio`, `heapq`, `io`, `json`, `mcx`, `onewire`, `platform`, `random`, `re`,
+> `struct`, `uctypes`.
