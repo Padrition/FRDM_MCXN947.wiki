@@ -6,6 +6,7 @@
     - [Zephyr set up and installation guide](https://github.com/Padrition/FRDM_MCXN947/wiki#settig-up-zephyr)
     - [First program with Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki#first-program-with-zephyr)
     - [Using MicroPython on FRDM-MCXN947](https://github.com/Padrition/FRDM_MCXN947/wiki#using-micropython-on-frdm-mcxn947)
+    - [MicroPython port to Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki#micropython-port-to-zephyr)
 
 # Overview
 
@@ -33,3 +34,7 @@ In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-wi
 ### Using MicroPython on *FRDM-MCXN947*
 
 In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-on-FRDM%E2%80%90MCXN947) you will be guided on how to install MicroPython on the *FRDM-MCXN947* board and how to write programs with Python's embedded subset and flash them onto the board.
+
+### MicroPython port to Zephyr
+
+In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-port-to-Zephyr-RTOS) you will be guided on how to build and install MicroPython on Zephyr RTOS. This section uses MicroPython port for Zephyr.
