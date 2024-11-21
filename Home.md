@@ -48,3 +48,10 @@ After setting up development environment and getting somewhat familiar with Zeph
 ### MicroPython modules
 In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Comparing-MicroPython-and-MicroPython-port-to-Zephyr#comparing-both-implementations) I draw parallels between two implementations and try to find which one support which modules.
 
+# How modules are getting included
+
+> [!NOTE]
+> Is section is in progress
+
+In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/How-modules-are-being-added-to-Zephyr-MicroPython) I want to explore how do modules are getting added to MicroPython build
+
