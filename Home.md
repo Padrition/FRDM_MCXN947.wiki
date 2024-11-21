@@ -9,6 +9,7 @@
     - [MicroPython port to Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki#micropython-port-to-zephyr)
   - [Comparing MicroPython and MicroPython port](https://github.com/Padrition/FRDM_MCXN947/wiki#comparing-micropython-and-micropython-port)
     - [MicroPython modules](https://github.com/Padrition/FRDM_MCXN947/wiki#micropython-modules)
+  - [How modules are getting included](https://github.com/Padrition/FRDM_MCXN947/wiki#how-modules-are-getting-included)
 
 # Overview
 
@@ -51,7 +52,7 @@ In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Comparing-Micro
 # How modules are getting included
 
 > [!NOTE]
-> Is section is in progress
+> Is section is in progress :construction: 
 
 In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/How-modules-are-being-added-to-Zephyr-MicroPython) I want to explore how do modules are getting added to MicroPython build
 
