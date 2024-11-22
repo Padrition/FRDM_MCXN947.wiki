@@ -131,3 +131,61 @@ object <module 'socket'> is of type module
   pkt_get_info -- <function>
 ```
 So our second speculation did not hold.
+
+Perhaps there is another place where the `socket` module is getting included. Let's search the `CMakeList.txt` file.
+
+There we can find the following part:
+```
+set(MICROPY_SOURCE_PORT
+    main.c
+    help.c
+    machine_i2c.c
+    machine_spi.c
+    machine_pin.c
+    modbluetooth_zephyr.c
+    modsocket.c # <= The socket module
+    modzephyr.c
+    modzsensor.c
+    mphalport.c
+    uart_core.c
+    zephyr_device.c
+    zephyr_storage.c
+    mpthreadport.c
+)
+list(TRANSFORM MICROPY_SOURCE_PORT PREPEND ${MICROPY_PORT_DIR}/)
+```
+
+Here we can see that the `modsocket.c` gets included into the final MicroPython build regardless of how it's listed in `mpconfigport.h` file.
+Let's try to comment out the `modsocket.c` from the `CMakeList.txt` file:
+```
+set(MICROPY_SOURCE_PORT
+    main.c
+    help.c
+    machine_i2c.c
+    machine_spi.c
+    machine_pin.c
+    modbluetooth_zephyr.c
+    # modsocket.c
+    modzephyr.c
+    modzsensor.c
+    mphalport.c
+    uart_core.c
+    zephyr_device.c
+    zephyr_storage.c
+    mpthreadport.c
+)
+```
+And build it like this with:
+```
+west build -p always -b frdm_mcxn947/mcxn947/cpu0 ~/micropython/ports/zephyr
+west flash
+```
+
+After that if we try to do `import socket` we get this:
+```
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ImportError: no module named 'socket'
+```
+
+And so we found two ways to turn on and off modules for Zephyrs' MicroPython port.
