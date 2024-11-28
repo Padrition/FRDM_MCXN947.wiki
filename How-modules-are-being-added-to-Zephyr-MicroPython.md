@@ -1,7 +1,7 @@
 # How modules are being added to Zephyr MicroPython
 In this section I want to try find out how different modules are being added to Zephyr MicroPython and try play around with it.
 
-## Turning off and on modules
+## Turning modules off and on
 First lets try find out what controls which modules are getting included in the MicroPython build and what do not.
 
 After jumping around between files in MicroPython directory, specifically `ports/zephyr` my attention was caught by `prj.conf` file. In the end of it we can find the following line:
@@ -189,3 +189,122 @@ ImportError: no module named 'socket'
 ```
 
 And so we found two ways to turn on and off modules for Zephyrs' MicroPython port.
+
+## Adding functionality
+After learning how to turn on and off modules let's add something of our own.
+
+Let's start simple and add a function to `hashlib` module (or any other if you want). This function will printout `Hello, hashlib` to standard output.
+
+First let's find where `hashlib` is defined.
+In the previous part of this section we could turn it on and off by tweaking value of `MICROPY_PY_HASHLIB` macro between `1` and `0` in `mpconfigport.h`. By searching for `MICROPY_PY_HASHLIB` in the `MicroPython` project structure we stumble upon the `modhashlib.c` file where the `hashlib` modules is defined.
+
+Here we can add our function like this:
+```c
+static void hashlib_printsha(void){
+    mp_print_str(MP_PYTHON_PRINTER, "Hello, hashlib\n");
+}
+```
+> [!NOTE]
+> I've added the code above after line 72
+
+
+Here we define a static function called `hashlib_printsha` which takes no parameters. In it's body we use `mp_print_str` function that is defined in `micropython/py/mprint.h` and allows us to print a string to `MP_PYTHON_PRINTER` which is macro that defines our print stream.
+
+When we compile `Zephyrs port of MicroPython`:
+```
+west build -p always -b frdm_mcxn947/mcxn947/cpu0 ~/micropython/ports/zephyr
+```
+
+The compiler warns us that this function is tho created, but never used:
+```
+warning: 'hashlib_printsha' defined but not used [-Wunused-function]
+   73 | static void hashlib_printsha(){
+      |             ^~~~~~~~~~~~~~~~
+```
+ 
+Hence we are not done. In fact we need to create a wrapper for our function and add this wrapper to a table `mp_module_hashlib_globals_table` which will expose the function.
+
+> [!NOTE]
+> This function will work without a wrapper, but it will give additional input.
+>
+> You can additionally redefine the `hashlib_printsha` to be like the wrapper.
+
+Let's start with wrapper and define it under our function:
+```c
+static mp_obj_t py_hashlib_printsha(void){
+    hashlib_printsha();
+    return mp_const_none;
+}
+```
+
+This wrapper `py_hashlib_printsha` takes no arguments and returns `mp_obj_t` data type of which you can learn [here](https://docs.micropython.org/en/v1.18/develop/memorymgt.html?highlight=mp_obj_t#the-object-model). In this wrapper we simply call our `hashlib_printsha` function and return `mp_const_none`. 
+
+The following said about `mp_const_none` in [this article](https://www.snaums.de/informatik/adding-a-module-to-micropython.html):
+```
+mp_const_none is a preprocessor-statement, which will be substituted to a pointer to mp_const_none_obj which in turn is an Python-object of mp_type_NoneType, which only has a print-function, that prints either "null" or "None". I don't want to go into more of a detail here.
+```
+
+Under this wrapper we define our constant object function with `MP_DEFINE_CONST_FUN_OBJ_0`:
+```c
+MP_DEFINE_CONST_FUN_OBJ_0(hashlib_printsha_obj,py_hashlib_printsha);
+```
+This macro wraps our function into an object called `hashlib_printsha_obj` and enforces that no argument will be used `_0`.
+
+Finally we can add this object to a global table of `hashlib` module:
+
+```c
+tatic const mp_rom_map_elem_t mp_module_hashlib_globals_table[] = {
+    { MP_ROM_QSTR(MP_QSTR___name__), MP_ROM_QSTR(MP_QSTR_hashlib) },
+    #if MICROPY_PY_HASHLIB_SHA256
+    { MP_ROM_QSTR(MP_QSTR_sha256), MP_ROM_PTR(&hashlib_sha256_type) },
+    #endif
+    #if MICROPY_PY_HASHLIB_SHA1
+    { MP_ROM_QSTR(MP_QSTR_sha1), MP_ROM_PTR(&hashlib_sha1_type) },
+    #endif
+    #if MICROPY_PY_HASHLIB_MD5
+    { MP_ROM_QSTR(MP_QSTR_md5), MP_ROM_PTR(&hashlib_md5_type) },
+    #endif
+    { MP_ROM_QSTR(MP_QSTR_printsha), MP_ROM_PTR(&hashlib_printsha_obj)}, // Our function 
+};
+```
+This table define what will be exposed to `MicroPython` when `hashlib` module is imported.
+This table consists of **key-value**  pairs where **key** is a representation of a `MicroPython` accessible name and **value** in our case is a pointer to our `hashlib_printsha_obj` object.
+
+> [!NOTE]
+> You can tweak the final name of the function by changing `MP_QSTR_printsha` like `MP_QSTR_hellohashlib`.
+
+After added the **name-ptr** pair to the table we can build `MicroPython` again:
+```
+west build -p always -b frdm_mcxn947/mcxn947/cpu0 ~/micropython/ports/zephyr
+```
+
+Now we do not get any warnings, so let's flash it to the board:
+
+```
+west flash
+```
+
+On the board we can first check if the function was added to `hashlib` module:
+```python
+import hashlib
+help(hashlib)
+```
+This gives us:
+```
+object <module 'hashlib'> is of type module
+  __name__ -- hashlib
+  sha256 -- <class 'sha256'>
+  printsha -- <function>
+```
+
+Let's now call this function:
+```python
+hashlib.printsha()
+```
+
+And this prints out our text:
+```
+Hello, hashlib
+```
+
+Hence we successfully extended functionality of the `hashlib` module.
