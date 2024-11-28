@@ -1,3 +1,8 @@
+### Section Index
+* [*Zephyr MicroPython*]()
+  - [Turning modules off and on]()
+  - [Adding functionality]()
+
 # How modules are being added to Zephyr MicroPython
 In this section I want to try find out how different modules are being added to Zephyr MicroPython and try play around with it.
 
