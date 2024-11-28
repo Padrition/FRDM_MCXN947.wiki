@@ -1,7 +1,7 @@
 ### Section Index
-* [*Zephyr MicroPython*]()
-  - [Turning modules off and on]()
-  - [Adding functionality]()
+* [*Adding modules to Zephyr MicroPython*](https://github.com/Padrition/FRDM_MCXN947/wiki/Adding-modules-to-Zephyr-MicroPython)
+  - [Turning modules off and on](https://github.com/Padrition/FRDM_MCXN947/wiki/Adding-modules-to-Zephyr-MicroPython#turning-modules-off-and-on)
+  - [Adding functionality](https://github.com/Padrition/FRDM_MCXN947/wiki/Adding-modules-to-Zephyr-MicroPython#adding-functionality)
 
 # How modules are being added to Zephyr MicroPython
 In this section I want to try find out how different modules are being added to Zephyr MicroPython and try play around with it.
