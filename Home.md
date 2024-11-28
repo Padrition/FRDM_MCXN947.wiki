@@ -8,7 +8,6 @@
     - [Using MicroPython on FRDM-MCXN947](https://github.com/Padrition/FRDM_MCXN947/wiki#using-micropython-on-frdm-mcxn947)
     - [MicroPython port to Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki#micropython-port-to-zephyr)
   - [Comparing MicroPython and MicroPython port](https://github.com/Padrition/FRDM_MCXN947/wiki#comparing-micropython-and-micropython-port)
-    - [MicroPython modules](https://github.com/Padrition/FRDM_MCXN947/wiki#micropython-modules)
   - [How modules are getting included](https://github.com/Padrition/FRDM_MCXN947/wiki#how-modules-are-getting-included)
 
 # Overview
@@ -46,7 +45,6 @@ In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/MicroPython-por
 
 After setting up development environment and getting somewhat familiar with Zephyr, NXPs' MicroPython and MicroPyton port to Zephyr we can compare the two implementations.
 
-### MicroPython modules
 In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Comparing-MicroPython-and-MicroPython-port-to-Zephyr#comparing-both-implementations) I draw parallels between two implementations and try to find which one support which modules.
 
 # How modules are getting included
