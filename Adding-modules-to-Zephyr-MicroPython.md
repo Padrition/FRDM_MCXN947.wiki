@@ -223,7 +223,7 @@ west build -p always -b frdm_mcxn947/mcxn947/cpu0 ~/micropython/ports/zephyr
 The compiler warns us that this function is tho created, but never used:
 ```
 warning: 'hashlib_printsha' defined but not used [-Wunused-function]
-   73 | static void hashlib_printsha(){
+   73 | static void hashlib_printsha(void){
       |             ^~~~~~~~~~~~~~~~
 ```
  
