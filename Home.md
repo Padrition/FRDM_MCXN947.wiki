@@ -49,5 +49,9 @@ In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Comparing-Micro
 
 # How modules are getting included
 
-In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Adding-modules-to-Zephyr-MicroPython) I want to explore how do modules are getting added to MicroPython build, how we can influence what modules are getting added and what not and add an additional functionality to a module.
+In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Adding-modules-to-Zephyr-MicroPython) I explore how do modules are getting added to MicroPython build, how we can influence what modules are getting added and what not and add an additional functionality to a module.
 
+# How to create a new module
+
+In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Creating-a-module) I explore how to create and register a new `MicroPython` 
+ module.
