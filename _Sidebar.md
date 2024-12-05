@@ -15,6 +15,6 @@
 
 * [Comparing NXPs' MicroPython and MicroPython port to Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki/Comparing-MicroPython-and-MicroPython-port-to-Zephyr)
 
-* [Creating a module](https://github.com/Padrition/FRDM_MCXN947/wiki/Creating-a-module)
-
 * [Adding modules to Zephyr MicroPython](https://github.com/Padrition/FRDM_MCXN947/wiki/Adding-modules-to-Zephyr-MicroPython)
+
+* [Creating a module](https://github.com/Padrition/FRDM_MCXN947/wiki/Creating-a-module)
