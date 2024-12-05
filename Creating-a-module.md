@@ -1,5 +1,5 @@
 ### Section index
-* [Creating a module]()
+* [Creating a module](https://github.com/Padrition/FRDM_MCXN947/wiki/Creating-a-module)
   - [Creating a dummy module]()
 
 # Creating a module
