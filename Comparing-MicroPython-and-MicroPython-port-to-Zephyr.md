@@ -225,8 +225,8 @@ Here I've prepared  this table to let you compare available modules in both Micr
 | | framebuf |
 | gc | gc |
 | hashlib | hashlib |
-| utime | heapq |
-| vfs | io |
+| | heapq |
+| | io |
 | | json |
 | machine | machine |
 | math | math |
@@ -247,3 +247,5 @@ Here I've prepared  this table to let you compare available modules in both Micr
 | zephyr | |
 | zsensor | |
 | usys | |
+| vfs | |
+| utime | |
