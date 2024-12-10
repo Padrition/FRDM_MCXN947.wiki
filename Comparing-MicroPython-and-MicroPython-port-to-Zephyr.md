@@ -212,41 +212,38 @@ Here I've prepared  this table to let you compare available modules in both Micr
 
 | MicroPython Port to Zephyr | NXP's MicroPython implementation |
 | --- | --- |
-| binascii | array |
-| builins | asyncio |
-| errno | binascii |
-| gc | builtins |
-| hashlib | cmath |
-| machine | collections |
-| math | deflate |
-| micropython | dht |
-| os | ds18x20 |
-| socket | errno |
-| sys | framebuf |
-| time | gc |
-| usys | hashlib |
+| | array |
+| | asyncio |
+| binascii | binascii |
+| builins | builtins |
+| | cmath |
+| | collections |
+| | deflate |
+| | dht |
+| | ds18x20 |
+| errno | errno |
+| | framebuf |
+| gc | gc |
+| hashlib | hashlib |
 | utime | heapq |
 | vfs | io |
-| zephyr | json |
-| zsensor | machine |
-| | math |
+| | json |
+| machine | machine |
+| math | math |
 | | mcx |
-| | micropython |
+| micropython | micropython |
 | | onewire |
-| | os |
+| os | os |
 | | platform |
 | | random |
 | | re |
 | | select |
 | | struct |
-| | sys |
-| | time |
+| sys | sys |
+| time | time |
 | | uasyncio |
 | | uctypes |
-
-> [!NOTE]
-> Of all listed above modules **MicroPython NXP's implementation** do not support only `socket` module.
->
-> In turn **MicroPython port to Zephyr** do not support `array`, `asyncio`, `cmath`, `collections`, `deflate`, `dht`,
-> `ds18x20`, `framebuf`, `select`, `ausyncio`, `heapq`, `io`, `json`, `mcx`, `onewire`, `platform`, `random`, `re`,
-> `struct`, `uctypes`.
+| socket | |
+| zephyr | |
+| zsensor | |
+| usys | |
