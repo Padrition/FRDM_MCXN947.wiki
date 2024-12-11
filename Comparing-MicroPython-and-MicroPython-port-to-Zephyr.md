@@ -239,13 +239,13 @@ Here I've prepared  this table to let you compare available modules in both Micr
 | | re |
 | | select |
 | | struct |
+| socket | |
 | sys | sys |
 | time | time |
 | | uasyncio |
 | | uctypes |
-| socket | |
+| usys | |
+| utime | |
+| vfs | |
 | zephyr | |
 | zsensor | |
-| usys | |
-| vfs | |
-| utime | |
