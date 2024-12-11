@@ -244,8 +244,8 @@ Here I've prepared  this table to let you compare available modules in both Micr
 | time | time |
 | | uasyncio |
 | | uctypes |
-| usys | |
-| utime | |
+| usys | usys |
+| utime | utime |
 | vfs | |
 | zephyr | |
 | zsensor | |
