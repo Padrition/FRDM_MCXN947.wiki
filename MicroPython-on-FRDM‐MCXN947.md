@@ -27,6 +27,9 @@ LinkServer flash MCXN947:FRDM-MCXN947 load firmware.bin  --addr 0
 ```
 
 > [!NOTE]
+> You can erase everything from the board with `LinkServer flash MCXN947:FRDM-MCXN947 erase `
+
+> [!NOTE]
 > If you do not have `LinkServer` installed reading [this part](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr#installing-nxp-linkserver) of the [Setting up Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki/Setting-up-Zephyr) article.
 
 This will install MicroPython onto the board and if we use a serial terminal to peek into the board we will see a welcome message and REPL like this:
