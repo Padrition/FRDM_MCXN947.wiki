@@ -56,3 +56,7 @@ In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Adding-modules-
 
 In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Creating-a-module) I explore how to create and register a new `MicroPython` 
  module.
+
+# Bringing two ports closer
+
+In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Bringing-Zephyr-port-closer-to-NXP's-port) I try to bring `Zephyr MicroPython port` and `NXP's MicroPython port` closer together in terms of modules.
