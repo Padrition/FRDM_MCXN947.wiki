@@ -18,3 +18,5 @@
 * [Adding modules to Zephyr MicroPython](https://github.com/Padrition/FRDM_MCXN947/wiki/Adding-modules-to-Zephyr-MicroPython)
 
 * [Creating a module](https://github.com/Padrition/FRDM_MCXN947/wiki/Creating-a-module)
+
+* [Bringing Zephyr port closer to NXP's port](https://github.com/Padrition/FRDM_MCXN947/wiki/Bringing-Zephyr-port-closer-to-NXP's-port)
