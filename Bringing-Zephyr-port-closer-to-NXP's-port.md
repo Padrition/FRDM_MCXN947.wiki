@@ -1,4 +1,8 @@
 ### Section index
+ * [Bringing Zephyr port closer to NXP's port](https://github.com/Padrition/FRDM_MCXN947/wiki/Bringing-Zephyr-port-closer-to-NXP's-port)
+   - [What we have now](https://github.com/Padrition/FRDM_MCXN947/wiki/Bringing-Zephyr-port-closer-to-NXP's-port#what-we-have-now)
+   - [Adding missing modules](https://github.com/Padrition/FRDM_MCXN947/wiki/Bringing-Zephyr-port-closer-to-NXP's-port#adding-missing-modules)
+   - [Table after adding modules](https://github.com/Padrition/FRDM_MCXN947/wiki/Bringing-Zephyr-port-closer-to-NXP's-port#table-after-adding-modules)
 
 # Bringing Zephyr port closer to NXP's port
 In this article I want to focus on bringing `MicroPython port on Zephyr` closer in terms of modules to `NXP's port of MicroPython`.
