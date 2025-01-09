@@ -3,6 +3,7 @@
    - [What we have now](https://github.com/Padrition/FRDM_MCXN947/wiki/Bringing-Zephyr-port-closer-to-NXP's-port#what-we-have-now)
    - [Adding missing modules](https://github.com/Padrition/FRDM_MCXN947/wiki/Bringing-Zephyr-port-closer-to-NXP's-port#adding-missing-modules)
    - [Table after adding modules](https://github.com/Padrition/FRDM_MCXN947/wiki/Bringing-Zephyr-port-closer-to-NXP's-port#table-after-adding-modules)
+   - [Work in progres :green_circle: ](https://github.com/Padrition/FRDM_MCXN947/wiki/Bringing-Zephyr-port-closer-to-NXP%27s-port/#work-in-progress)
 
 # Bringing Zephyr port closer to NXP's port
 In this article I want to focus on bringing `MicroPython port on Zephyr` closer in terms of modules to `NXP's port of MicroPython`.
@@ -414,3 +415,27 @@ This is the state of our table after adding modules that were missing to `Zephyr
 
 
 This left only 5 modules missing in `Zephyrs MicroPython port`.
+
+## Work in progress
+I want to briefly touch on how `MicroPython` and `Zephyr` are constantly in development and new modules, better implementations etc. are constantly being added by the community. If you find something missing before trying to implement it try searching among issues and pull requests - there is a chance it might be just waiting to be merged. Actually something alike happened to me as I was preparing to start implementing support for `machine.PWM`. `PWM` sub-module was is in the time of writing is not implemented for `Zephyrs'` port in `MycroPython` repository, but there is a [pull request](https://github.com/micropython/micropython/pull/16046) that would bring it. Instead of trying to implement PWM myself I decided to clone those [changes](https://github.com/Ayush1325/micropython/tree/zephyr-pwm) from PR and try them out with **FRDM-MCXN947** board.
+
+The only changes I needed to do is to create in cloned `MicroPython` fork `frdm_mcxn947_mcxn947_cpu0.conf` file in `/ports/zephyr/boards`. In the file add :
+```
+CONFIG_PWM=y
+CONFIG_PWM_MCUX=y
+```
+Build and flash to the board from `Zephyr/zephyr` directory:
+```
+west build -p always -b frdm_mcxn947/mcxn947/cpu0 /path_to/micropython/ports/zephyr/
+west flash
+```
+
+Then you can try use `machine.PWM`:
+```python
+from machine import PWM
+pwm = PWM(("pwm0",0),freq=500, duty_ns=200)
+print(pwm) # Outputs <PWM Controller 1003ad90 channel=0  duty_ns=200 freq=500, flags=0>
+print(pwm.duty_ns()) #Outputs 200
+``` 
+
+The `PWM` sub-module would be added even without `CONFIG_PWM` and `CONFIG_PWM_MCUX` flags, but pwm device would not be enabled and you would be getting `ValueError: device pwm0 not found` error.
