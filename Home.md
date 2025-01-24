@@ -10,7 +10,7 @@
   - [Comparing MicroPython and MicroPython port](https://github.com/Padrition/FRDM_MCXN947/wiki#comparing-micropython-and-micropython-port)
   - [How modules are getting included](https://github.com/Padrition/FRDM_MCXN947/wiki#how-modules-are-getting-included)
   - [How to create a new module](https://github.com/Padrition/FRDM_MCXN947/wiki#how-to-create-a-new-module)
-  - [Bringing two ports closer :green_circle: ](https://github.com/Padrition/FRDM_MCXN947/wiki#bringing-two-ports-closer)
+  - [Bringing two ports closer](https://github.com/Padrition/FRDM_MCXN947/wiki#bringing-two-ports-closer)
 
 # Overview
 
