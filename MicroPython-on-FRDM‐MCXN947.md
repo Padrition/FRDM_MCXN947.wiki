@@ -73,6 +73,24 @@ This will help us connect to the REPL on out board, then we can simply copy our 
 > [!NOTE]
 > If you copy `main.py` program onto the board with MicroPython this program will run automatically when the board boots.
 
+> [!TIP]
+> Much more later on in the process of using MicroPython Zephyr port and trying to load programs on the FRDM-MCXN947 board
+> I ran into the following issue:
+> ```
+> Copying '/home/padrition/main.py' to '/pyboard/main.py' ...
+> timed out or error in transfer to remote: b'F'
+> ```
+> using `rshell`, after trying to increase buffer size, set or unset some flags I still didn't find a better solution to use `ampy` instead.
+> To install `ampy` you will need to setup python virtual environment and install it using `pip` :
+> ```
+> pip install adafruit-ampy
+> ```
+> after that you can use on of the following commands:
+> ```
+> ampy --port /dev/ttyACM0 run you_micropython_code.py # will run the code on board and output boards output to your terminal
+> ampy --port /dev/ttyACM0 run --no-output you_micropython_code.py # will not output boards output
+> ```
+
 In the same directory where you created Python `venv` environment create a `main.py` file and populate it with this code:
 ```Python
 import machine, time
