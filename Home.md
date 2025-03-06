@@ -11,6 +11,7 @@
   - [How modules are getting included](https://github.com/Padrition/FRDM_MCXN947/wiki#how-modules-are-getting-included)
   - [How to create a new module](https://github.com/Padrition/FRDM_MCXN947/wiki#how-to-create-a-new-module)
   - [Bringing two ports closer](https://github.com/Padrition/FRDM_MCXN947/wiki#bringing-two-ports-closer)
+  - [Building HTTP server](https://github.com/Padrition/FRDM_MCXN947/wiki#building-http-server)
 
 # Overview
 
@@ -61,3 +62,6 @@ In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Creating-a-modu
 # Bringing two ports closer
 
 In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/Bringing-Zephyr-port-closer-to-NXP's-port) I try to bring `Zephyr MicroPython port` and `NXP's MicroPython port` closer together in terms of modules.
+
+# Building HTTP server
+In [this section](https://github.com/Padrition/FRDM_MCXN947/wiki/HTTP-server) I create an HTTP server that serves HTML content with `Zephyr MicroPython port`.
