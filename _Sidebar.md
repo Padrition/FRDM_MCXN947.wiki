@@ -20,3 +20,5 @@
 * [Creating a module](https://github.com/Padrition/FRDM_MCXN947/wiki/Creating-a-module)
 
 * [Bringing Zephyr port closer to NXP's port](https://github.com/Padrition/FRDM_MCXN947/wiki/Bringing-Zephyr-port-closer-to-NXP's-port)
+
+* [HTTP server](https://github.com/Padrition/FRDM_MCXN947/wiki/HTTP-server)
