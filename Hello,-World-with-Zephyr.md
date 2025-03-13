@@ -3,7 +3,7 @@
   - [Building first program](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-with-Zephyr#building-first-program)
   - [Flashing first program](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-with-Zephyr#flashing-first-program)
   - [Tinkering the first program](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-with-Zephyr#tinkering-the-first-program)
-  - [Adding device support](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-with-Zephyr#adding-device-support)
+  - [Adding device support :green_circle: ](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-with-Zephyr#adding-device-support)
     - [How devicetree is configured in Zephyr](https://github.com/Padrition/FRDM_MCXN947/wiki/Hello,-World-with-Zephyr#how-devicetree-is-configured-in-zephyr)
 
 # Building and flashing programs on FRDM-MCXN947
