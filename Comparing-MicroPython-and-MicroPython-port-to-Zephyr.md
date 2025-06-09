@@ -249,3 +249,49 @@ Here I've prepared  this table to let you compare available modules in both Micr
 | vfs | |
 | zephyr | |
 | zsensor | |
+
+### Performance comparison
+To compare performance of both implementations a simple timing of compilation of Fibonacci Sequence was used.
+The test code is as follows:
+```python
+import utime
+import gc
+
+TEST_COUNT = 10
+SEQUENCE_LENGTH = 50_000
+
+def fib(n):
+    a, b = 0, 1
+    for _ in range(n):
+        a, b = b, a + b
+    return a
+
+print("Starting \t with ", gc.mem_free(), "bytes free")
+result_sum = 0
+for i in range(TEST_COUNT):
+    start = utime.ticks_ms()
+    fib(SEQUENCE_LENGTH)
+    end = utime.ticks_ms()
+    diff_ms = utime.ticks_diff(end, start)
+    result_sum += diff_ms
+    print("[",i,"]Calculation time: ", diff_ms, "ms \t with ", gc.mem_free(), "bytes free")
+    gc.collect()
+
+print("Average calculation time: ", result_sum / TEST_COUNT, "ms")
+```
+
+Output of Zephyr port implementation:
+```
+Starting         with  46448 bytes free
+[ 0 ]Calculation time:  11232 ms         with  2608 bytes free
+[ 1 ]Calculation time:  11237 ms         with  2608 bytes free
+[ 2 ]Calculation time:  11266 ms         with  24528 bytes free
+[ 3 ]Calculation time:  11357 ms         with  2608 bytes free
+[ 4 ]Calculation time:  11238 ms         with  11376 bytes free
+[ 5 ]Calculation time:  11932 ms         with  26160 bytes free
+[ 6 ]Calculation time:  11275 ms         with  2608 bytes free
+[ 7 ]Calculation time:  11591 ms         with  2608 bytes free
+[ 8 ]Calculation time:  11238 ms         with  11376 bytes free
+[ 9 ]Calculation time:  11429 ms         with  6848 bytes free
+Average calculation time:  11379.5 ms
+```
