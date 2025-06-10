@@ -295,3 +295,21 @@ Starting         with  46448 bytes free
 [ 9 ]Calculation time:  11429 ms         with  6848 bytes free
 Average calculation time:  11379.5 ms
 ```
+
+Output of NXP port implementation:
+```
+[ 0 ]Calculation time:  30801 ms 	 with  77680 bytes free
+[ 1 ]Calculation time:  30913 ms 	 with  43072 bytes free
+[ 2 ]Calculation time:  30779 ms 	 with  34080 bytes free
+[ 3 ]Calculation time:  30460 ms 	 with  77008 bytes free
+[ 4 ]Calculation time:  30791 ms 	 with  81376 bytes free
+[ 5 ]Calculation time:  30573 ms 	 with  68432 bytes free
+[ 6 ]Calculation time:  30665 ms 	 with  68736 bytes free
+[ 7 ]Calculation time:  30517 ms 	 with  76992 bytes free
+[ 9 ]Calculation time:  30665 ms 	 with  68736 bytes free
+Average calculation time:  30673.7 ms
+```
+
+>[!NOTE]
+> In the NXP implementation inside the `fib` function Garbage collector prints debug information to the output.
+> I used `grep "\[\|Av" > output.txt` to filter the output.
